@@ -150,7 +150,6 @@ const promotions = [
   },
   {
     title: "December Cuticle Oil Giveaway",
-    startsOn: "2026-12-01",
     endsOn: "2026-12-31",
     timing: "December 1 – 31, 2026",
     details: [
