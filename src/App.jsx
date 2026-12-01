@@ -149,6 +149,15 @@ const promotions = [
     ],
   },
   {
+    title: "December Cuticle Oil Giveaway",
+    startsOn: "2026-12-01",
+    endsOn: "2026-12-31",
+    timing: "December 1 – 31, 2026",
+    details: [
+      "Enjoy a complimentary cuticle oil when you visit us this December. Choose your favorite from our selection of scents!",
+    ],
+  },
+  {
     title: "Holiday Gift Card Bonus",
     startsOn: "2026-11-15",
     endsOn: "2026-12-31",
