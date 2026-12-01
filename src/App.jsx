@@ -141,6 +141,14 @@ const reviews = [
 
 const promotions = [
   {
+    title: "Christmas Eve Celebration",
+    endsOn: "2026-12-24",
+    timing: "Thursday, December 24, 2026",
+    details: [
+      "Celebrate Christmas Eve with us! All salon guests are invited to enjoy complimentary catered food and drinks on December 24.",
+    ],
+  },
+  {
     title: "Holiday Gift Card Bonus",
     startsOn: "2026-11-15",
     endsOn: "2026-12-31",
